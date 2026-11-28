@@ -1,0 +1,33 @@
+{
+  "program": {
+    "title": "Мировая экономика",
+    "description": "Образовательная программа «Мировая экономика» направлена на подготовку специалистов, способных свободно ориентироваться в многообразии теоретических и прикладных проблем, которые ставят перед экономистом динамичные изменения, происходящие в современном мире.",
+    "programUrl": "https://www.hse.ru/ba/we/"
+      },
+  "people": [
+    {
+      "role": "Студент образовательной программы",
+      "name": "Мареева Екатерина Александровна",
+      "email": "ekaalemareeva@edu.hse.ru",
+      "photo": "./images/me.jpg",
+      "alt": "Фото студента",
+      "siteUrl": "https://vmarshirov.github.io/g06u28/040_bootstrap_js/"
+    },
+    {
+      "role": "Руководитель образовательной программы",
+      "name": "Щербакова Алина Вячеславовна",
+      "email": "ashcherbakova@hse.ru",
+      "photo": "./images/alina.png",
+      "alt": "Фото руководителя программы",
+      "siteUrl": "https://www.hse.ru/staff/ashcherbakova/"
+    },
+    {
+      "role": "Менеджер образовательной программы",
+      "name": "Заяц Елена Игоревна",
+      "email": "ezayats@hse.ru",
+      "photo": "./images/elena.jpg",
+      "alt": "фото менеджера программы",
+      "siteUrl": "https://www.hse.ru/staff/ezayats"
+    }
+  ]
+}

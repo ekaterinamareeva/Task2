@@ -1,0 +1,78 @@
+[
+    {
+        "id": "1",
+        "title": "Oops!… I Did It Again",
+        "artist": "Britney Spears",
+        "vendor_code": "111",
+        "price": 5500,
+        "img": "./images/opps.jpg"
+    },
+    {
+        "id": "2",
+        "title": "1989",
+        "artist": "Taylor Swift",
+        "vendor_code": "222",
+        "price": 9891,
+        "img": "./images/1989.jpeg"
+    },
+    {
+        "id": "3",
+        "title": "F1 The Album",
+        "artist": "Hans Zimmer",
+        "vendor_code": "333",
+        "price": 6440,
+        "img": "./images/f1.png"
+    },
+    {
+        "id": "4",
+        "title": "The Eminem Show",
+        "artist": "Eminem",
+        "vendor_code": "444",
+        "price": 6660,
+        "img": "./images/IMG_8270.jpg"
+    },
+    {
+        "id": "5",
+        "title": "Favourite Worst Nightmare",
+        "artist": "Arctic Monkeys",
+        "vendor_code": "555",
+        "price": 5050,
+        "img": "./images/mon.jpg"
+    },
+    {
+        "id": "6",
+        "title": "Hotel Paper",
+        "artist": "Michelle Branch",
+        "vendor_code": "666",
+        "price": 5380,
+        "img": "./images/paper.png"
+    },
+    {
+        "id": "7",
+        "title": "Hit Me Hard and Soft",
+        "artist": "Billie Eilish",
+        "vendor_code": "777",
+        "price": 6300,
+        "img": "./images/hit.png"
+    },
+    {
+        "id": "8",
+        "title": "Последний герой",
+        "artist": "КИНО",
+        "vendor_code": "888",
+        "price": 5600,
+        "img": "./images/kino.png"
+    },
+    {
+        "id": "9",
+        "title": "Unicamentecelentano",
+        "artist": "Adriano Celentano",
+        "vendor_code": "999",
+        "price": 5900,
+        "img": "./images/cel.png"
+    }
+    ]
+
+
+
+

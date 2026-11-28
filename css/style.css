@@ -1,0 +1,151 @@
+body {
+            background-color: #F6E7FE;
+            margin: 25px;
+            font-size: 20px;
+            font-family: Georgia, serif;
+        }
+        nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+nav a {
+    background-color: #E1CCEB;
+    color: #4B2863;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+        nav a.active {
+        background-color: #A27EB4;
+        color: white;
+        }
+        .foto-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+        .foto {
+    flex: 0 1 250px;
+    text-align: center;
+}
+
+.foto img {
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    outline: 2px solid #8A5AA5;
+    outline-offset: 5px;
+}
+
+    .title {
+    text-align: center;
+    color: #4B2863;
+    font-size: 60px;
+    font-style: italic;
+}
+    .links {
+    background-color: #E1CCEB;
+    text-align: center;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+.links a {
+    background-color: #E1CCEB;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.links img {
+    width: 50px;
+    height: 50px;
+}
+.header {
+    background-color: #D8BDE5;
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.footer {
+    background-color: #E1CCEB;
+    color: #4B2863;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+/* карточка альбома */
+.album-card {
+    width: 300px;
+    padding: 15px;
+    background-color: #EBDCF2;
+    border: 1px solid #D8BDE5;
+    border-radius: 15px;
+    margin: 10px;
+    box-sizing: border-box;
+}
+
+/* Обложка альбома */
+.album-img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Название альбома */
+.album-title {
+    color: #4B2863;
+    font-size: 22px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Исполнитель */
+.album-artist {
+    color: #78518B;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Цена */
+.album-price {
+    color: #4B2863;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+.album-order {
+    color: #4B2863;
+    text-align: center;
+    font-size: 18px;
+}
+.album-order input {
+    width: 70px;
+    padding: 5px;
+    border: 1px solid #B99AC9;
+    border-radius: 7px;
+}
+/* убрали элементы списка */
+#node_for_insert {
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+.album-card a {
+    color: #6B3F82;
+}
+#programUrl {
+    color: #6B3F82;
+}
